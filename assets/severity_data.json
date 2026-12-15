@@ -1,9 +1,9 @@
 {
-  "current_severity": 159.7,
-  "current_cpi": 155.8,
-  "yoy_severity_change": 3.1,
-  "yoy_cpi_change": 3.9,
-  "gap": 3.9,
-  "last_date": "2026-10-01",
-  "updated_at": "2026-11-15 12:09:15"
+  "current_severity": 159.6,
+  "current_cpi": 155.1,
+  "yoy_severity_change": 2.9,
+  "yoy_cpi_change": 3.7,
+  "gap": 4.5,
+  "last_date": "2026-11-01",
+  "updated_at": "2026-12-15 12:12:07"
 }
